@@ -7,4 +7,16 @@ Prestashop trenutno poganja več kot 250.000 trgovin širom sveta – velja za n
 
 S svojo napredno osnovo, bo PrestaShop prav gotovo prava rešitev za vse , ki potrebujemo zanesljivo, razširljivo in varno spletno trgovino.
 
-## 
+## Zakaj je PrestaShop prava odločitev?
+* Ogromno razširitev
+* Oblika trgovine
+* Brskanje po katalogu
+* Upravljanje naročil
+* Poročila in analiza
+* Gostovanje in varnost
+* Družabno nakupovanje in še več
+
+### PrestaShop - Najboljša izkušnja prodaje na spletu
+
+
+
